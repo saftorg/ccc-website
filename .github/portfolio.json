@@ -1,7 +1,0 @@
-{
-  "deploy": {
-    "domain": "ccc.saftapologetics.com",
-    "build": "bun run generate",
-    "assets": ".output/public"
-  }
-}
